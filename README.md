@@ -1,0 +1,2 @@
+# ban
+auto ban bot
